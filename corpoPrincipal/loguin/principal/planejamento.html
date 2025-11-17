@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Oak Finance - Planejamento</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/planejamento.css">
+  <script src="js/base.js" defer></script>
+  <script src="js/planejamento.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="logo-container">
+      <img src="logoSemFundo.png" alt="Logo Oaksquare" class="logo">
+      <h1 class="company-name"><span>Oak Finance</span></h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="principal.html" class="nav-link">Início</a></li>
+        <li><a href="planejamento.html" class="nav-link">Planejamento</a></li>
+        <li><a href="investimentos.html" class="nav-link">Investimentos</a></li>  
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Seção explicativa -->
+  <section class="hero">
+    <h1>Planejamento Financeiro Inteligente</h1>
+    <p>Aqui você pode enviar seu extrato em PDF. Nossa IA irá ativar e analisar seus dados, 
+       oferecendo insights personalizados para organizar suas metas financeiras.</p>
+  </section>
+
+  <!-- Terminal / Chat com IA -->
+  <section class="terminal">
+    <!-- Janela de chat -->
+    <div id="chatWindow" class="chat-window">
+      <div class="message system">💬 Bem-vindo ao Planejamento Oak Finance! Envie seu extrato em PDF para começar.</div>
+    </div>
+
+    <!-- Área de upload PDF -->
+    <div id="dropZone">
+      <p>Arraste seu PDF aqui ou clique para selecionar</p>
+      <input type="file" id="fileInput" accept="application/pdf" hidden>
+    </div>
+
+    <!-- Formulário de chat -->
+    <form id="chatForm" class="chat-form">
+      <input type="text" id="chatInput" placeholder="Digite sua mensagem..." autocomplete="off" />
+      <button type="submit">Enviar</button>
+      <button type="button" id="sendPDF">Enviar PDF</button>
+    </form>
+
+    <!-- Visualização do PDF -->
+    <div id="pdfViewer">
+      <iframe id="pdfFrame"></iframe>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 Oak Finance. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

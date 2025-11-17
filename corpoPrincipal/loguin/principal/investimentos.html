@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Oak Finance - Investimentos</title>
+  <link rel="stylesheet" href="css/investimentos.css">
+  <link rel="stylesheet" href="css/base.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+ <script src="js/base.js" defer></script>
+<script src="js/investimentos.js" defer></script> <!-- ou planejamento.js, investimentos.js -->
+
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="logo-container">
+      <img src="logoSemFundo.png" alt="Logo Oaksquare" class="logo">
+      <h1 class="company-name"><span>Oak Finance</span></h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="principal.html" class="nav-link">Início</a></li>
+        <li><a href="planejamento.html" class="nav-link">Planejamento</a></li>
+        <li><a href="investimentos.html" class="nav-link">Investimentos</a></li>  
+      </ul>
+    </nav>
+  </header>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h1>FAQ - Investimentos</h1>
+    <div class="faq-item">
+      <button class="faq-question">O que são investimentos?</button>
+      <div class="faq-answer">
+        <p>Investimentos são aplicações de recursos com o objetivo de gerar retorno futuro. Podem variar de seguros a ações de alto risco.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Quais os riscos envolvidos?</button>
+      <div class="faq-answer">
+        <p>Todo investimento possui risco. Alguns oferecem segurança quase total, enquanto outros podem gerar perdas significativas, mas também altos lucros.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question">Como escolher o melhor investimento?</button>
+      <div class="faq-answer">
+        <p>Depende do seu perfil: iniciante, intermediário ou experiente. Avalie sua tolerância ao risco e seus objetivos financeiros.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gráfico simples -->
+  <section class="graficos">
+    <h2>Visualização de Riscos e Retornos</h2>
+    <canvas id="graficoInvestimentos" width="600" height="400"></canvas>
+  </section>
+
+  <!-- Gráfico avançado interativo -->
+  <section class="graficos">
+    <h2>Perfis de Investidores - Áreas de Risco</h2>
+    <div class="perfil-selector">
+      <label>Selecione seu perfil:</label>
+      <select id="perfilSelect">
+        <option value="iniciantes">Iniciantes</option>
+        <option value="intermediarios">Intermediários</option>
+        <option value="experientes">Experientes</option>
+      </select>
+    </div>
+    <canvas id="graficoPerfis" width="600" height="400"></canvas>
+  </section>
+
+  <!-- Cards -->
+  <section class="cards">
+    <div class="card">
+      <h2>Iniciantes</h2>
+      <p>Investimentos seguros, sem perdas. Ideal para quem está começando.</p>
+    </div>
+    <div class="card">
+      <h2>Intermediários</h2>
+      <p>Já investem e entendem um pouco do assunto. Buscam lucrar mais, aceitando até 50% de risco.</p>
+    </div>
+    <div class="card">
+      <h2>Experientes</h2>
+      <p>Conhecem profundamente o mercado. Aceitam alto risco de perda em troca de altos lucros.</p>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 Oaksquare. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
